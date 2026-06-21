@@ -1,0 +1,37 @@
+---
+description: No Solo premium UI standards — custom, polished screens (not generic/cheap)
+globs: "{app,components}/**/*.{tsx,ts}"
+alwaysApply: true
+---
+
+# No Solo Premium UI
+
+When designing or building No Solo screens, prioritize a **premium, custom** feel — never default stock-looking UI.
+
+## Design principles
+
+- **Custom components** over raw Material/default iOS widgets everywhere
+- **Strong typography & spacing** — consistent type scale, generous whitespace, clear hierarchy
+- **Cohesive design system** — theme tokens (colors, radii, shadows), reusable Card/Badge/Button primitives
+- **Illustrations** — SVG (`react-native-svg`) or Lottie for onboarding, empty states, and hero moments
+- **Motion** — Reanimated for subtle transitions (reveal, match, tab changes); avoid static, lifeless screens
+- **Custom fonts & accent color** — one distinctive accent; avoid generic purple-gradient SaaS clichés
+
+## No Solo-specific patterns
+
+- **Open Call cards** — niche/platform badges, collab type, city chip; feel editorial not listicle
+- **Anonymized interests** — abstract avatars or silhouettes until profile reveal; no real names/photos pre-reveal
+- **Profile reveal** — intentional animation when mutual visibility unlocks
+- **Empty states** — illustrated + helpful copy, never bare "No data"
+
+## Stack for polish
+
+- NativeWind or themed StyleSheet for consistency
+- `react-native-reanimated` + `react-native-gesture-handler` for motion
+- `react-native-svg` / Lottie for illustrations
+
+## Avoid
+
+- Cluttered layouts, inconsistent padding, system-default pickers/buttons without styling
+- Generic stock icon-only screens with no personality
+- Skipping empty/loading/error states

@@ -1,0 +1,25 @@
+---
+description: 18+ age gate for account setup — age is internal only, never shown on profiles
+alwaysApply: true
+---
+
+# NoSolo age gate (18+)
+
+## Rule
+
+- **Minimum age: 18** to create a profile or use creator features.
+- **Age / date of birth is internal only** — for verifying eligibility at signup, not for display.
+- **Never show age** on profile UI, open calls, cards, or anywhere other users can see.
+
+## New user account setup
+
+When implementing signup, onboarding, or profile creation:
+
+1. Collect **date of birth** (or age) before profile is created.
+2. Use `utils/ageVerification.ts` (`MIN_CREATOR_AGE`, `checkCreatorAgeEligibility`).
+3. If under 18 → **block profile creation** with a clear message; no bypass.
+4. Store DOB/age in **private account fields** only — exclude from public profile API responses.
+
+## Why (do not weaken)
+
+Safety for users and legal/platform risk for the team if minors are allowed. See `docs/age-verification.md`.

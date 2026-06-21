@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "No Solo",
+    "slug": "nosolo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "nosolo",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0A0A0B"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nosolo.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0B"
+      },
+      "package": "com.nosolo.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font",
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow NoSolo to access your photos for your profile showcase loop.",
+          "cameraPermission": "Allow NoSolo to use your camera for profile showcase photos."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
